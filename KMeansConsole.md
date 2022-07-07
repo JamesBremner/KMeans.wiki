@@ -16,7 +16,7 @@ The iris data set ( http://archive.ics.uci.edu/ml/datasets/Iris ) has 4 attribut
 The application outputs
 
 ```
->KMeans.exe 4 ..\data\bezdekIris.data 3
+>KMeansConsole.exe 4 ..\data\bezdekIris.data 3
 0 5.1 3.5 1.4 0.2 , 50 7 3.2 4.7 1.4 , 100 6.3 3.3 6 2.5 , Total distance 103.982
 Total distance 97.249
 Total distance 97.2046
